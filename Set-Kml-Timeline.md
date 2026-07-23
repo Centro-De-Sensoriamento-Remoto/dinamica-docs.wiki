@@ -1,0 +1,37 @@
+# Set Kml Timeline
+
+## Description
+
+Adds a georeferenced KML to a KML timeline, associating it with the time interval given by Begin Time and End Time, so that it appears at the right point when the timeline is played back in Google Earth.
+
+## Inputs
+
+| Name | Type | Description |
+| --- | --- | --- |
+| Kml | [Kml Type](Kml-Type) | Georeferenced KML to add to the timeline. |
+
+## Optional Inputs
+
+| Name | Type | Description | Default Value |
+| --- | --- | --- | --- |
+| Kml Timeline | [Kml Timeline Type](Kml-Timeline-Type) | Existing timeline KML, already holding previously added maps, that Kml is appended to; the combined result is returned as Result. If not given, a new timeline is started. | .none |
+| Begin Time | [Date Type](Date-Type) | Date Kml should begin appearing in the timeline. Accepted formats are year (YYYY), year and month (YYYY-MM), or a complete date (YYYY-MM-DD). | .none |
+| End Time | [Date Type](Date-Type) | Date Kml should stop appearing in the timeline. Accepted formats are year (YYYY), year and month (YYYY-MM), or a complete date (YYYY-MM-DD). | .none |
+
+## Outputs
+
+| Name | Type | Description |
+| --- | --- | --- |
+| Result | [Kml Timeline Type](Kml-Timeline-Type) | Resulting timeline KML, with georeferenced maps placed at their associated dates. |
+
+## Group
+
+[Map Algebra](Functor-List#map-algebra)
+
+## Notes
+
+None.
+
+## Internal Name
+
+SetKmlTimeline

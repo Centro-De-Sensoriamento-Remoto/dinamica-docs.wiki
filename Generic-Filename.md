@@ -1,0 +1,33 @@
+# Generic Filename
+
+## Description
+
+Declares a generic filename that can be reused as the input to more than one functor, instead of repeating the same constant throughout the model.
+
+## Inputs
+
+| Name | Type | Description |
+| --- | --- | --- |
+| Constant | [Generic Filename Type](Generic-Filename-Type) | Generic filename or constant. |
+
+## Optional Inputs
+
+None.
+
+## Outputs
+
+| Name | Type | Description |
+| --- | --- | --- |
+| Object | [Generic Filename Type](Generic-Filename-Type) | Generic filename provided as the functor input. |
+
+## Group
+
+[Map Algebra Supplementary](Functor-List#map-algebra-supplementary)
+
+## Notes
+
+None.
+
+## Internal Name
+
+GenericFilename
