@@ -79,36 +79,36 @@ The following options are accepted for backward compatibility but are ignored:
 
 Run a model script using automatic worker detection and the default settings:
 
-```
+```powershell
 DinamicaConsole "C:\models\my_model.ego"
 ```
 
 Run a model script with 4 workers, the Aggressive memory policy, and beep when finished:
 
-```
+```powershell
 DinamicaConsole -processors=4 -memory-allocation-policy=4 -beep "C:\models\my_model.ego"
 ```
 
 Convert a model script to XML without running it:
 
-```
+```powershell
 DinamicaConsole -dont-run -output="C:\models\my_model.xml" "C:\models\my_model.ego"
 ```
 
 List the available accelerator devices:
 
-```
+```powershell
 DinamicaConsole -list-accelerators "C:\models\my_model.ego"
 ```
 
 Run a model script with a reduced, more verbose log level for troubleshooting, restricted to the functor scheduler subsystem:
 
-```
+```powershell
 DinamicaConsole -log-level=6 -log-subsystem=8 "C:\models\my_model.ego"
 ```
 
 Run a model script at the Debug level, logging multiple subsystems at once by summing their flags — here, `GENERAL=1` + `FUNCTOR_SCHEDULER=8` + `MAP_IO_HANDLER=128` = `137`:
 
-```
+```powershell
 DinamicaConsole -log-level=6 -log-subsystem=137 "C:\models\my_model.ego"
 ```

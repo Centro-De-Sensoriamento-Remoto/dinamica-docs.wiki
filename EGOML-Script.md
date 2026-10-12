@@ -6,7 +6,7 @@ Any model can be saved as an EGOML document. The resulting file uses the extensi
 
 The EGOML file is an XML document written according to the following DTD; see [w3schools' DTD tutorial](https://www.w3schools.com/xml/xml_dtd_intro.asp) for a good introduction to the DTD description syntax:
 
-```
+```xml
 <?xml version="1.0"?>
 <!DOCTYPE script [
   <!ELEMENT script (property*, functor*, containerfunctor*)>
